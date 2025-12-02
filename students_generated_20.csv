@@ -1,0 +1,21 @@
+student_id,name,age,gender,department,year,cgpa,attendance_percentage,hosteller
+S001,Shruti Pandey,23,M,EEE,3,6.52,86,1
+S002,Sneha Singh,22,M,CSE,3,7.53,85,0
+S003,Sachin Sen,18,M,ECE,3,6.85,81,1
+S004,Nisha Roy,22,M,EEE,4,8.5,67,1
+S005,Sachin Pandey,20,F,ECE,4,7.77,80,0
+S006,Farhan Verma,19,F,IT,1,9.02,73,0
+S007,Tanmay Agarwal,23,M,ME,1,8.24,95,0
+S008,Shruti Roy,23,F,CSE,3,8.21,65,0
+S009,Ashish Singh,19,F,ECE,3,9.86,75,1
+S010,Shruti Roy,22,F,ECE,3,7.69,65,1
+S011,Sneha Patel,21,F,IT,2,7.44,67,1
+S012,Tanmay Roy,22,F,ME,4,8.36,95,1
+S013,Farhan Mohanty,23,M,ME,4,7.23,75,1
+S014,Omkar Kaur,22,M,CSE,1,6.95,90,1
+S015,Aman Pandey,19,F,ME,2,7.29,83,1
+S016,Juhi Patel,23,F,CE,1,9.3,70,0
+S017,Rahul Mohanty,18,F,ME,4,8.74,68,1
+S018,Ashish Ali,18,M,ECE,2,9.42,68,0
+S019,Arvind Reddy,20,F,ME,2,9.41,66,0
+S020,Harsh Sinha,23,M,CSE,3,6.38,81,1
